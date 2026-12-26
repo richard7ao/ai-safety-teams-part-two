@@ -14,6 +14,6 @@ The careers page of each team in part two, and how many listings its job board h
 4. **Irregular**. A security lab for AI: it tests how well models attack and defend. 7 listings, all in Tel Aviv.\
    [irregular.com/careers](https://www.irregular.com/careers)
 
-None of these four lists a job in London. Two of the four in part one do.
+None of these four lists a job in London.
 
 Good luck with the applications.
